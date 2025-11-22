@@ -1,0 +1,3408 @@
+[
+    {
+        "Id": "31166aba8ec84971af0409444ad0b49b",
+        "RecognitionStatus": "Success",
+        "Offset": 700000,
+        "Duration": 44000000,
+        "Channel": 0,
+        "DisplayText": "Been clicking in this with a lot of points on the board. We'll see if that trend continues.",
+        "NBest": [
+            {
+                "Confidence": 0.80386746,
+                "Lexical": "been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "ITN": "been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "MaskedITN": "been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "Display": "Been clicking in this with a lot of points on the board. We'll see if that trend continues.",
+                "Words": [
+                    {
+                        "Word": "been",
+                        "Offset": 700000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "clicking",
+                        "Offset": 2700000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 7500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 8300000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 11100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 12700000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "lot",
+                        "Offset": 13100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "of",
+                        "Offset": 16300000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "points",
+                        "Offset": 17100000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 20700000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 21900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "board",
+                        "Offset": 23100000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "we'll",
+                        "Offset": 27100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "see",
+                        "Offset": 29100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "if",
+                        "Offset": 31100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 31900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "trend",
+                        "Offset": 33900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "continues",
+                        "Offset": 37500000,
+                        "Duration": 7200000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.7300909,
+                "Lexical": "you've been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "ITN": "you've been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "MaskedITN": "you've been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "Display": "you've been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "Words": [
+                    {
+                        "Word": "you've",
+                        "Offset": 700000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "been",
+                        "Offset": 3100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "clicking",
+                        "Offset": 4700000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 7900000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 8700000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 11100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 12700000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "lot",
+                        "Offset": 13100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "of",
+                        "Offset": 16300000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "points",
+                        "Offset": 17100000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 20700000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 21900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "board",
+                        "Offset": 23100000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "we'll",
+                        "Offset": 27100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "see",
+                        "Offset": 29100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "if",
+                        "Offset": 31100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 31900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "trend",
+                        "Offset": 33900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "continues",
+                        "Offset": 37500000,
+                        "Duration": 10400000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.7242201,
+                "Lexical": "have been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "ITN": "have been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "MaskedITN": "have been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "Display": "have been clicking in this with a lot of points on the board we'll see if that trend continues",
+                "Words": [
+                    {
+                        "Word": "have",
+                        "Offset": 700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "been",
+                        "Offset": 2300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "clicking",
+                        "Offset": 3900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 7500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 8300000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 11100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 12700000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "lot",
+                        "Offset": 13100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "of",
+                        "Offset": 16300000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "points",
+                        "Offset": 17100000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 20700000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 21900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "board",
+                        "Offset": 23100000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "we'll",
+                        "Offset": 27100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "see",
+                        "Offset": 29100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "if",
+                        "Offset": 31100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 31900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "trend",
+                        "Offset": 33900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "continues",
+                        "Offset": 37500000,
+                        "Duration": 10400000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.7645058,
+                "Lexical": "been clicking in this with a lot of points on the board we'll see if that trend continues going",
+                "ITN": "been clicking in this with a lot of points on the board we'll see if that trend continues going",
+                "MaskedITN": "been clicking in this with a lot of points on the board we'll see if that trend continues going",
+                "Display": "been clicking in this with a lot of points on the board we'll see if that trend continues going",
+                "Words": [
+                    {
+                        "Word": "been",
+                        "Offset": 700000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "clicking",
+                        "Offset": 2700000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 7500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 8300000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 11100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 12700000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "lot",
+                        "Offset": 13100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "of",
+                        "Offset": 16300000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "points",
+                        "Offset": 17100000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 20700000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 21900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "board",
+                        "Offset": 23100000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "we'll",
+                        "Offset": 27100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "see",
+                        "Offset": 29100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "if",
+                        "Offset": 31100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 31900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "trend",
+                        "Offset": 33900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "continues",
+                        "Offset": 37500000,
+                        "Duration": 10400000
+                    },
+                    {
+                        "Word": "going",
+                        "Offset": 55900000,
+                        "Duration": 4800000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.696386,
+                "Lexical": "you've been clicking in this with a lot of points on the board we'll see if that trend continues going",
+                "ITN": "you've been clicking in this with a lot of points on the board we'll see if that trend continues going",
+                "MaskedITN": "you've been clicking in this with a lot of points on the board we'll see if that trend continues going",
+                "Display": "you've been clicking in this with a lot of points on the board we'll see if that trend continues going",
+                "Words": [
+                    {
+                        "Word": "you've",
+                        "Offset": 700000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "been",
+                        "Offset": 3100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "clicking",
+                        "Offset": 4700000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 7900000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 8700000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 11100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 12700000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "lot",
+                        "Offset": 13100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "of",
+                        "Offset": 16300000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "points",
+                        "Offset": 17100000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 20700000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 21900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "board",
+                        "Offset": 23100000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "we'll",
+                        "Offset": 27100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "see",
+                        "Offset": 29100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "if",
+                        "Offset": 31100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 31900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "trend",
+                        "Offset": 33900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "continues",
+                        "Offset": 37500000,
+                        "Duration": 10400000
+                    },
+                    {
+                        "Word": "going",
+                        "Offset": 55900000,
+                        "Duration": 4800000
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "92bd586e2039431b9b849820ae6a4ddd",
+        "RecognitionStatus": "Success",
+        "Offset": 61600000,
+        "Duration": 16400000,
+        "Channel": 0,
+        "DisplayText": "Going for Metcalf on the deep ball.",
+        "NBest": [
+            {
+                "Confidence": 0.6754467,
+                "Lexical": "going for metcalf on the deep ball",
+                "ITN": "going for metcalf on the deep ball",
+                "MaskedITN": "going for metcalf on the deep ball",
+                "Display": "Going for Metcalf on the deep ball.",
+                "Words": [
+                    {
+                        "Word": "going",
+                        "Offset": 61600000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "for",
+                        "Offset": 63600000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "metcalf",
+                        "Offset": 64800000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 67600000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 68400000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "deep",
+                        "Offset": 69600000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "ball",
+                        "Offset": 72000000,
+                        "Duration": 6000000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.55101633,
+                "Lexical": "going from metcalf on the deep ball",
+                "ITN": "going from metcalf on the deep ball",
+                "MaskedITN": "going from metcalf on the deep ball",
+                "Display": "going from metcalf on the deep ball",
+                "Words": [
+                    {
+                        "Word": "going",
+                        "Offset": 61600000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "from",
+                        "Offset": 63600000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "metcalf",
+                        "Offset": 65200000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 68000000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 68800000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "deep",
+                        "Offset": 70000000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "ball",
+                        "Offset": 72000000,
+                        "Duration": 6000000
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "7d780dd7c4554345b2db702b33eda09d",
+        "RecognitionStatus": "Success",
+        "Offset": 95500000,
+        "Duration": 20400000,
+        "Channel": 0,
+        "DisplayText": "He's got a man complete.",
+        "NBest": [
+            {
+                "Confidence": 0.66267467,
+                "Lexical": "he's got a man complete",
+                "ITN": "he's got a man complete",
+                "MaskedITN": "he's got a man complete",
+                "Display": "He's got a man complete.",
+                "Words": [
+                    {
+                        "Word": "he's",
+                        "Offset": 95500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "got",
+                        "Offset": 97900000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 101100000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "man",
+                        "Offset": 101500000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "complete",
+                        "Offset": 109100000,
+                        "Duration": 6800000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.58270663,
+                "Lexical": "he's got a man comple",
+                "ITN": "he's got a man comple",
+                "MaskedITN": "he's got a man comple",
+                "Display": "he's got a man comple",
+                "Words": [
+                    {
+                        "Word": "he's",
+                        "Offset": 95500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "got",
+                        "Offset": 97900000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 101100000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "man",
+                        "Offset": 101500000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "comple",
+                        "Offset": 111100000,
+                        "Duration": 4800000
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "2de7bce3623542cd96bb7675bbb5c1d4",
+        "RecognitionStatus": "Success",
+        "Offset": 119100000,
+        "Duration": 19600000,
+        "Channel": 0,
+        "DisplayText": "Pass the ****** and he.",
+        "NBest": [
+            {
+                "Confidence": 0.1630513,
+                "Lexical": "pass the tranny and he",
+                "ITN": "pass the tranny and he",
+                "MaskedITN": "pass the ****** and he",
+                "Display": "Pass the ****** and he.",
+                "Words": [
+                    {
+                        "Word": "pass",
+                        "Offset": 119100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 123100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "tranny",
+                        "Offset": 126700000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 129100000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "he",
+                        "Offset": 137900000,
+                        "Duration": 800000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.08408958,
+                "Lexical": "past the twenty and he",
+                "ITN": "past the twenty and he",
+                "MaskedITN": "past the twenty and he",
+                "Display": "past the twenty and he",
+                "Words": [
+                    {
+                        "Word": "past",
+                        "Offset": 122300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 123900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "twenty",
+                        "Offset": 126700000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 129100000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "he",
+                        "Offset": 137900000,
+                        "Duration": 800000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.13215336,
+                "Lexical": "past the tranny and he",
+                "ITN": "past the tranny and he",
+                "MaskedITN": "past the tranny and he",
+                "Display": "past the tranny and he",
+                "Words": [
+                    {
+                        "Word": "past",
+                        "Offset": 122300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 123900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "tranny",
+                        "Offset": 126700000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 129100000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "he",
+                        "Offset": 137900000,
+                        "Duration": 800000
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "dd55320d4acf4bfc9d37ae03d1e427dd",
+        "RecognitionStatus": "Success",
+        "Offset": 155000000,
+        "Duration": 12800000,
+        "Channel": 0,
+        "DisplayText": "For the Seattle touchdown.",
+        "NBest": [
+            {
+                "Confidence": 0.47404617,
+                "Lexical": "for the seattle touchdown",
+                "ITN": "for the seattle touchdown",
+                "MaskedITN": "for the seattle touchdown",
+                "Display": "For the Seattle touchdown.",
+                "Words": [
+                    {
+                        "Word": "for",
+                        "Offset": 155000000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 159000000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "seattle",
+                        "Offset": 161000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "touchdown",
+                        "Offset": 164200000,
+                        "Duration": 3600000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.4027757,
+                "Lexical": "from the seattle touchdown",
+                "ITN": "from the seattle touchdown",
+                "MaskedITN": "from the seattle touchdown",
+                "Display": "from the seattle touchdown",
+                "Words": [
+                    {
+                        "Word": "from",
+                        "Offset": 154200000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 159000000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "seattle",
+                        "Offset": 161000000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "touchdown",
+                        "Offset": 164200000,
+                        "Duration": 3600000
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "a16bd39cec944c708a9f3db62b033448",
+        "RecognitionStatus": "Success",
+        "Offset": 182500000,
+        "Duration": 295600000,
+        "Channel": 0,
+        "DisplayText": "DK Metcalf, 96 yards as his guys continue to pour it on. I think all teams probably like seeing that schedule for the first time, looking at Week 1, a good we're at home. This is why you want to be home in Week 1. They're looking sharp. And then I agree with you totally. That's what you want. But it carries a little extra pressure with that as well because you and I both know protecting the home field, winning your home games is paramount in this league. So you go into it. Yeah, we want it.",
+        "NBest": [
+            {
+                "Confidence": 0.83161277,
+                "Lexical": "DK metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and then i agree with you totally that's what you want but it carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "ITN": "DK metcalf 96 yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week 1 a good we're at home this is why you want to be home in week 1 they're looking sharp and then i agree with you totally that's what you want but it carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "MaskedITN": "dk metcalf 96 yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week 1 a good we're at home this is why you want to be home in week 1 they're looking sharp and then i agree with you totally that's what you want but it carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "Display": "DK Metcalf, 96 yards as his guys continue to pour it on. I think all teams probably like seeing that schedule for the first time, looking at Week 1, a good we're at home. This is why you want to be home in Week 1. They're looking sharp. And then I agree with you totally. That's what you want. But it carries a little extra pressure with that as well because you and I both know protecting the home field, winning your home games is paramount in this league. So you go into it. Yeah, we want it.",
+                "Words": [
+                    {
+                        "Word": "DK",
+                        "Offset": 182500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "metcalf",
+                        "Offset": 189300000,
+                        "Duration": 8800000
+                    },
+                    {
+                        "Word": "ninety",
+                        "Offset": 202500000,
+                        "Duration": 7200000
+                    },
+                    {
+                        "Word": "six",
+                        "Offset": 209700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "yards",
+                        "Offset": 214500000,
+                        "Duration": 10000000
+                    },
+                    {
+                        "Word": "as",
+                        "Offset": 224900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "his",
+                        "Offset": 228500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "guys",
+                        "Offset": 230900000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "continue",
+                        "Offset": 235700000,
+                        "Duration": 9200000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 244900000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "pour",
+                        "Offset": 246500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 249700000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 250500000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 260500000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "think",
+                        "Offset": 260900000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "all",
+                        "Offset": 264100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "teams",
+                        "Offset": 265700000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "probably",
+                        "Offset": 269300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "like",
+                        "Offset": 272900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "seeing",
+                        "Offset": 275300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 278500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "schedule",
+                        "Offset": 280900000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "for",
+                        "Offset": 284900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 286100000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "first",
+                        "Offset": 287300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "time",
+                        "Offset": 289700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "looking",
+                        "Offset": 292500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "at",
+                        "Offset": 295700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "week",
+                        "Offset": 297300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "one",
+                        "Offset": 299700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 303700000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "good",
+                        "Offset": 305300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "we're",
+                        "Offset": 308500000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "at",
+                        "Offset": 311300000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 312100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 315300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "is",
+                        "Offset": 318500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "why",
+                        "Offset": 320100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 322500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 324100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 326100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "be",
+                        "Offset": 326900000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 328500000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 330500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "week",
+                        "Offset": 331300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "one",
+                        "Offset": 333300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "they're",
+                        "Offset": 334500000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "looking",
+                        "Offset": 337300000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "sharp",
+                        "Offset": 340100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 343300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "then",
+                        "Offset": 344900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 346900000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "agree",
+                        "Offset": 347300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 349700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 351300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "totally",
+                        "Offset": 352500000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "that's",
+                        "Offset": 356500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "what",
+                        "Offset": 359700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 361300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 362900000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "but",
+                        "Offset": 367700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 370500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "carries",
+                        "Offset": 371300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 374900000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "little",
+                        "Offset": 375300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "extra",
+                        "Offset": 377700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "pressure",
+                        "Offset": 381700000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 386100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 388100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "as",
+                        "Offset": 390500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "well",
+                        "Offset": 392100000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "because",
+                        "Offset": 395700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 399700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 401300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 402500000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "both",
+                        "Offset": 402900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "know",
+                        "Offset": 405300000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "protecting",
+                        "Offset": 412900000,
+                        "Duration": 6000000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 418900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 420100000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "field",
+                        "Offset": 422900000,
+                        "Duration": 5600000
+                    },
+                    {
+                        "Word": "winning",
+                        "Offset": 429300000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "your",
+                        "Offset": 433300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 435300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "games",
+                        "Offset": 436900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "is",
+                        "Offset": 439300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "paramount",
+                        "Offset": 442100000,
+                        "Duration": 6000000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 448100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 448900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "league",
+                        "Offset": 451300000,
+                        "Duration": 5200000
+                    },
+                    {
+                        "Word": "so",
+                        "Offset": 457300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 460900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "go",
+                        "Offset": 462900000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "into",
+                        "Offset": 465700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 468500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "yeah",
+                        "Offset": 469300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "we",
+                        "Offset": 471700000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 472500000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 476500000,
+                        "Duration": 1600000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.8343606,
+                "Lexical": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and i agree with you totally that's what you want but it carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "ITN": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and i agree with you totally that's what you want but it carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "MaskedITN": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and i agree with you totally that's what you want but it carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "Display": "DK metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and i agree with you totally that's what you want but it carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "Words": [
+                    {
+                        "Word": "DK",
+                        "Offset": 182500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "metcalf",
+                        "Offset": 189300000,
+                        "Duration": 8800000
+                    },
+                    {
+                        "Word": "ninety",
+                        "Offset": 202500000,
+                        "Duration": 7200000
+                    },
+                    {
+                        "Word": "six",
+                        "Offset": 209700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "yards",
+                        "Offset": 214500000,
+                        "Duration": 10000000
+                    },
+                    {
+                        "Word": "as",
+                        "Offset": 224900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "his",
+                        "Offset": 228500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "guys",
+                        "Offset": 230900000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "continue",
+                        "Offset": 235700000,
+                        "Duration": 9200000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 244900000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "pour",
+                        "Offset": 246500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 249700000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 250500000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 260500000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "think",
+                        "Offset": 260900000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "all",
+                        "Offset": 264100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "teams",
+                        "Offset": 265700000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "probably",
+                        "Offset": 269300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "like",
+                        "Offset": 272900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "seeing",
+                        "Offset": 275300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 278500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "schedule",
+                        "Offset": 280900000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "for",
+                        "Offset": 284900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 286100000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "first",
+                        "Offset": 287300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "time",
+                        "Offset": 289700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "looking",
+                        "Offset": 292500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "at",
+                        "Offset": 295700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "week",
+                        "Offset": 297300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "one",
+                        "Offset": 299700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 303700000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "good",
+                        "Offset": 305300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "we're",
+                        "Offset": 308500000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "at",
+                        "Offset": 311300000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 312100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 315300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "is",
+                        "Offset": 318500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "why",
+                        "Offset": 320100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 322500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 324100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 326100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "be",
+                        "Offset": 326900000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 328500000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 330500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "week",
+                        "Offset": 331300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "one",
+                        "Offset": 333300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "they're",
+                        "Offset": 334500000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "looking",
+                        "Offset": 337300000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "sharp",
+                        "Offset": 340100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 343300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 345300000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "agree",
+                        "Offset": 345700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 349700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 351300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "totally",
+                        "Offset": 352500000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "that's",
+                        "Offset": 356500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "what",
+                        "Offset": 359700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 361300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 362900000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "but",
+                        "Offset": 367700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 370500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "carries",
+                        "Offset": 371300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 374900000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "little",
+                        "Offset": 375300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "extra",
+                        "Offset": 377700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "pressure",
+                        "Offset": 381700000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 386100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 388100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "as",
+                        "Offset": 390500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "well",
+                        "Offset": 392100000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "because",
+                        "Offset": 395700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 399700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 401300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 402500000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "both",
+                        "Offset": 402900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "know",
+                        "Offset": 405300000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "protecting",
+                        "Offset": 412900000,
+                        "Duration": 6000000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 418900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 420100000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "field",
+                        "Offset": 422900000,
+                        "Duration": 5600000
+                    },
+                    {
+                        "Word": "winning",
+                        "Offset": 429300000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "your",
+                        "Offset": 433300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 435300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "games",
+                        "Offset": 436900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "is",
+                        "Offset": 439300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "paramount",
+                        "Offset": 442100000,
+                        "Duration": 6000000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 448100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 448900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "league",
+                        "Offset": 451300000,
+                        "Duration": 5200000
+                    },
+                    {
+                        "Word": "so",
+                        "Offset": 457300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 460900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "go",
+                        "Offset": 462900000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "into",
+                        "Offset": 465700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 468500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "yeah",
+                        "Offset": 469300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "we",
+                        "Offset": 471700000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 472500000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 476500000,
+                        "Duration": 1600000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.8315248,
+                "Lexical": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and then i agree with you totally that's what you want but that carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "ITN": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and then i agree with you totally that's what you want but that carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "MaskedITN": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and then i agree with you totally that's what you want but that carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "Display": "DK metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and then i agree with you totally that's what you want but that carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "Words": [
+                    {
+                        "Word": "DK",
+                        "Offset": 182500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "metcalf",
+                        "Offset": 189300000,
+                        "Duration": 8800000
+                    },
+                    {
+                        "Word": "ninety",
+                        "Offset": 202500000,
+                        "Duration": 7200000
+                    },
+                    {
+                        "Word": "six",
+                        "Offset": 209700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "yards",
+                        "Offset": 214500000,
+                        "Duration": 10000000
+                    },
+                    {
+                        "Word": "as",
+                        "Offset": 224900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "his",
+                        "Offset": 228500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "guys",
+                        "Offset": 230900000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "continue",
+                        "Offset": 235700000,
+                        "Duration": 9200000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 244900000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "pour",
+                        "Offset": 246500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 249700000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 250500000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 260500000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "think",
+                        "Offset": 260900000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "all",
+                        "Offset": 264100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "teams",
+                        "Offset": 265700000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "probably",
+                        "Offset": 269300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "like",
+                        "Offset": 272900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "seeing",
+                        "Offset": 275300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 278500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "schedule",
+                        "Offset": 280900000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "for",
+                        "Offset": 284900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 286100000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "first",
+                        "Offset": 287300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "time",
+                        "Offset": 289700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "looking",
+                        "Offset": 292500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "at",
+                        "Offset": 295700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "week",
+                        "Offset": 297300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "one",
+                        "Offset": 299700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 303700000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "good",
+                        "Offset": 305300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "we're",
+                        "Offset": 308500000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "at",
+                        "Offset": 311300000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 312100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 315300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "is",
+                        "Offset": 318500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "why",
+                        "Offset": 320100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 322500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 324100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 326100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "be",
+                        "Offset": 326900000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 328500000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 330500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "week",
+                        "Offset": 331300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "one",
+                        "Offset": 333300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "they're",
+                        "Offset": 334500000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "looking",
+                        "Offset": 337300000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "sharp",
+                        "Offset": 340100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 343300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "then",
+                        "Offset": 344900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 346900000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "agree",
+                        "Offset": 347300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 349700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 351300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "totally",
+                        "Offset": 352500000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "that's",
+                        "Offset": 356500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "what",
+                        "Offset": 359700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 361300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 362900000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "but",
+                        "Offset": 367700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 369300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "carries",
+                        "Offset": 371300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 374900000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "little",
+                        "Offset": 375300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "extra",
+                        "Offset": 377700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "pressure",
+                        "Offset": 381700000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 386100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 388100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "as",
+                        "Offset": 390500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "well",
+                        "Offset": 392100000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "because",
+                        "Offset": 395700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 399700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 401300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 402500000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "both",
+                        "Offset": 402900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "know",
+                        "Offset": 405300000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "protecting",
+                        "Offset": 412900000,
+                        "Duration": 6000000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 418900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 420100000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "field",
+                        "Offset": 422900000,
+                        "Duration": 5600000
+                    },
+                    {
+                        "Word": "winning",
+                        "Offset": 429300000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "your",
+                        "Offset": 433300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 435300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "games",
+                        "Offset": 436900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "is",
+                        "Offset": 439300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "paramount",
+                        "Offset": 442100000,
+                        "Duration": 6000000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 448100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 448900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "league",
+                        "Offset": 451300000,
+                        "Duration": 5200000
+                    },
+                    {
+                        "Word": "so",
+                        "Offset": 457300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 460900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "go",
+                        "Offset": 462900000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "into",
+                        "Offset": 465700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 468500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "yeah",
+                        "Offset": 469300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "we",
+                        "Offset": 471700000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 472500000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 476500000,
+                        "Duration": 1600000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.83033985,
+                "Lexical": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and then i agree with you totally that's what you want but there carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "ITN": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and then i agree with you totally that's what you want but there carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "MaskedITN": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and then i agree with you totally that's what you want but there carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "Display": "DK metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and then i agree with you totally that's what you want but there carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "Words": [
+                    {
+                        "Word": "DK",
+                        "Offset": 182500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "metcalf",
+                        "Offset": 189300000,
+                        "Duration": 8800000
+                    },
+                    {
+                        "Word": "ninety",
+                        "Offset": 202500000,
+                        "Duration": 7200000
+                    },
+                    {
+                        "Word": "six",
+                        "Offset": 209700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "yards",
+                        "Offset": 214500000,
+                        "Duration": 10000000
+                    },
+                    {
+                        "Word": "as",
+                        "Offset": 224900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "his",
+                        "Offset": 228500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "guys",
+                        "Offset": 230900000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "continue",
+                        "Offset": 235700000,
+                        "Duration": 9200000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 244900000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "pour",
+                        "Offset": 246500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 249700000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 250500000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 260500000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "think",
+                        "Offset": 260900000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "all",
+                        "Offset": 264100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "teams",
+                        "Offset": 265700000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "probably",
+                        "Offset": 269300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "like",
+                        "Offset": 272900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "seeing",
+                        "Offset": 275300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 278500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "schedule",
+                        "Offset": 280900000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "for",
+                        "Offset": 284900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 286100000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "first",
+                        "Offset": 287300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "time",
+                        "Offset": 289700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "looking",
+                        "Offset": 292500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "at",
+                        "Offset": 295700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "week",
+                        "Offset": 297300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "one",
+                        "Offset": 299700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 303700000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "good",
+                        "Offset": 305300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "we're",
+                        "Offset": 308500000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "at",
+                        "Offset": 311300000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 312100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 315300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "is",
+                        "Offset": 318500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "why",
+                        "Offset": 320100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 322500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 324100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 326100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "be",
+                        "Offset": 326900000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 328500000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 330500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "week",
+                        "Offset": 331300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "one",
+                        "Offset": 333300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "they're",
+                        "Offset": 334500000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "looking",
+                        "Offset": 337300000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "sharp",
+                        "Offset": 340100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 343300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "then",
+                        "Offset": 344900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 346900000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "agree",
+                        "Offset": 347300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 349700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 351300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "totally",
+                        "Offset": 352500000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "that's",
+                        "Offset": 356500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "what",
+                        "Offset": 359700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 361300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 362900000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "but",
+                        "Offset": 367700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "there",
+                        "Offset": 369300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "carries",
+                        "Offset": 371700000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 374900000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "little",
+                        "Offset": 375300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "extra",
+                        "Offset": 377700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "pressure",
+                        "Offset": 381700000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 386100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 388100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "as",
+                        "Offset": 390500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "well",
+                        "Offset": 392100000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "because",
+                        "Offset": 395700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 399700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 401300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 402500000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "both",
+                        "Offset": 402900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "know",
+                        "Offset": 405300000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "protecting",
+                        "Offset": 412900000,
+                        "Duration": 6000000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 418900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 420100000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "field",
+                        "Offset": 422900000,
+                        "Duration": 5600000
+                    },
+                    {
+                        "Word": "winning",
+                        "Offset": 429300000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "your",
+                        "Offset": 433300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 435300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "games",
+                        "Offset": 436900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "is",
+                        "Offset": 439300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "paramount",
+                        "Offset": 442100000,
+                        "Duration": 6000000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 448100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 448900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "league",
+                        "Offset": 451300000,
+                        "Duration": 5200000
+                    },
+                    {
+                        "Word": "so",
+                        "Offset": 457300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 460900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "go",
+                        "Offset": 462900000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "into",
+                        "Offset": 465700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 468500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "yeah",
+                        "Offset": 469300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "we",
+                        "Offset": 471700000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 472500000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 476500000,
+                        "Duration": 1600000
+                    }
+                ]
+            },
+            {
+                "Confidence": 0.8330747,
+                "Lexical": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and i agree with you totally that's what you want but there carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "ITN": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and i agree with you totally that's what you want but there carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "MaskedITN": "dk metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and i agree with you totally that's what you want but there carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "Display": "DK metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home this is why you want to be home in week one they're looking sharp and i agree with you totally that's what you want but there carries a little extra pressure with that as well because you and i both know protecting the home field winning your home games is paramount in this league so you go into it yeah we want it",
+                "Words": [
+                    {
+                        "Word": "DK",
+                        "Offset": 182500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "metcalf",
+                        "Offset": 189300000,
+                        "Duration": 8800000
+                    },
+                    {
+                        "Word": "ninety",
+                        "Offset": 202500000,
+                        "Duration": 7200000
+                    },
+                    {
+                        "Word": "six",
+                        "Offset": 209700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "yards",
+                        "Offset": 214500000,
+                        "Duration": 10000000
+                    },
+                    {
+                        "Word": "as",
+                        "Offset": 224900000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "his",
+                        "Offset": 228500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "guys",
+                        "Offset": 230900000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "continue",
+                        "Offset": 235700000,
+                        "Duration": 9200000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 244900000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "pour",
+                        "Offset": 246500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 249700000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "on",
+                        "Offset": 250500000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 260500000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "think",
+                        "Offset": 260900000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "all",
+                        "Offset": 264100000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "teams",
+                        "Offset": 265700000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "probably",
+                        "Offset": 269300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "like",
+                        "Offset": 272900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "seeing",
+                        "Offset": 275300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 278500000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "schedule",
+                        "Offset": 280900000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "for",
+                        "Offset": 284900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 286100000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "first",
+                        "Offset": 287300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "time",
+                        "Offset": 289700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "looking",
+                        "Offset": 292500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "at",
+                        "Offset": 295700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "week",
+                        "Offset": 297300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "one",
+                        "Offset": 299700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 303700000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "good",
+                        "Offset": 305300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "we're",
+                        "Offset": 308500000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "at",
+                        "Offset": 311300000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 312100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 315300000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "is",
+                        "Offset": 318500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "why",
+                        "Offset": 320100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 322500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 324100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "to",
+                        "Offset": 326100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "be",
+                        "Offset": 326900000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 328500000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 330500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "week",
+                        "Offset": 331300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "one",
+                        "Offset": 333300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "they're",
+                        "Offset": 334500000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "looking",
+                        "Offset": 337300000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "sharp",
+                        "Offset": 340100000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 343300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 345300000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "agree",
+                        "Offset": 345700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 349700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 351300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "totally",
+                        "Offset": 352500000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "that's",
+                        "Offset": 356500000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "what",
+                        "Offset": 359700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 361300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 362900000,
+                        "Duration": 4800000
+                    },
+                    {
+                        "Word": "but",
+                        "Offset": 367700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "there",
+                        "Offset": 369300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "carries",
+                        "Offset": 371700000,
+                        "Duration": 3200000
+                    },
+                    {
+                        "Word": "a",
+                        "Offset": 374900000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "little",
+                        "Offset": 375300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "extra",
+                        "Offset": 377700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "pressure",
+                        "Offset": 381700000,
+                        "Duration": 4400000
+                    },
+                    {
+                        "Word": "with",
+                        "Offset": 386100000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "that",
+                        "Offset": 388100000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "as",
+                        "Offset": 390500000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "well",
+                        "Offset": 392100000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "because",
+                        "Offset": 395700000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 399700000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "and",
+                        "Offset": 401300000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "i",
+                        "Offset": 402500000,
+                        "Duration": 400000
+                    },
+                    {
+                        "Word": "both",
+                        "Offset": 402900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "know",
+                        "Offset": 405300000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "protecting",
+                        "Offset": 412900000,
+                        "Duration": 6000000
+                    },
+                    {
+                        "Word": "the",
+                        "Offset": 418900000,
+                        "Duration": 1200000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 420100000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "field",
+                        "Offset": 422900000,
+                        "Duration": 5600000
+                    },
+                    {
+                        "Word": "winning",
+                        "Offset": 429300000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "your",
+                        "Offset": 433300000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "home",
+                        "Offset": 435300000,
+                        "Duration": 1600000
+                    },
+                    {
+                        "Word": "games",
+                        "Offset": 436900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "is",
+                        "Offset": 439300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "paramount",
+                        "Offset": 442100000,
+                        "Duration": 6000000
+                    },
+                    {
+                        "Word": "in",
+                        "Offset": 448100000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "this",
+                        "Offset": 448900000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "league",
+                        "Offset": 451300000,
+                        "Duration": 5200000
+                    },
+                    {
+                        "Word": "so",
+                        "Offset": 457300000,
+                        "Duration": 3600000
+                    },
+                    {
+                        "Word": "you",
+                        "Offset": 460900000,
+                        "Duration": 2000000
+                    },
+                    {
+                        "Word": "go",
+                        "Offset": 462900000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "into",
+                        "Offset": 465700000,
+                        "Duration": 2800000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 468500000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "yeah",
+                        "Offset": 469300000,
+                        "Duration": 2400000
+                    },
+                    {
+                        "Word": "we",
+                        "Offset": 471700000,
+                        "Duration": 800000
+                    },
+                    {
+                        "Word": "want",
+                        "Offset": 472500000,
+                        "Duration": 4000000
+                    },
+                    {
+                        "Word": "it",
+                        "Offset": 476500000,
+                        "Duration": 1600000
+                    }
+                ]
+            }
+        ]
+    }
+]
