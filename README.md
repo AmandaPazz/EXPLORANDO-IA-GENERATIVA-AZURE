@@ -18,6 +18,9 @@ Este repositório contém anotações e insights sobre os conceitos fundamentais
 - [Azure Machine Learning](#azure-machine-learning)
 - [Análise de Texto e Linguagem](#análise-de-texto-e-linguagem)
 - [Tradução](#tradução)
+- [🧪 Testes Práticos com Azure](#-testes-práticos-com-azure)
+  - [Azure Speech Studio](#azure-speech-studio---transcrição-de-áudio-com-ruído-de-fundo)
+  - [Azure Language Studio](#azure-language-studio---análise-de-sentimento-e-opinião)
 
 ---
 
@@ -31,7 +34,7 @@ Programas de Inteligência Artificial que aprenderam a ler e escrever analisando
 
 Eles não "pensam" como nós. Eles calculam estatisticamente, palavra por palavra, qual é o termo mais provável de vir a seguir numa frase para fazer sentido.
 
-![Processamento de Linguagem Natural](./images/pln.png)
+![Processamento de Linguagem Natural](./resources/pln.png)
 
 ---
 
@@ -109,7 +112,7 @@ O computador não entende frases inteiras. Ele precisa quebrar tudo em pedacinho
 
 Apenas os números da tokenização não têm significado (o número 101 não diz se "Eu" é um verbo ou um pronome). Os embeddings resolvem isso.
 
-![Embeddings](./images/embedding.png)
+![Embeddings](./resources/embedding.png)
 
 - **O que faz:** Converte cada token em uma lista complexa de coordenadas numéricas (um vetor).
 
@@ -121,7 +124,7 @@ Apenas os números da tokenização não têm significado (o número 101 não di
 
 É o mecanismo que permite ao modelo olhar para **todas as palavras da frase ao mesmo tempo** e decidir quais são importantes umas para as outras.
 
-![Mecanismo de Atenção](./images/attention.png)
+![Mecanismo de Atenção](./resources/attention.png)
 
 - **O que faz:** Para cada palavra que o modelo lê, ele atribui um "peso" (importância) a todas as outras palavras da frase para entender o significado daquela específica.
 
@@ -170,7 +173,7 @@ São assistentes de Inteligência Artificial que vivem **dentro** dos programas 
 
 Machine Learning é um campo da Inteligência Artificial onde os computadores aprendem a realizar tarefas sem terem sido explicitamente programados para cada passo.
 
-![Machine Learning](./images/machineLearning.png)
+![Machine Learning](./resources/machineLearning.png)
 
 - **O conceito:** Em vez de você dar as regras ("se acontecer X, faça Y"), você dá **dados** (exemplos do passado) e o computador descobre as regras sozinho.
 
@@ -201,7 +204,7 @@ Machine Learning é um campo da Inteligência Artificial onde os computadores ap
 
 Essas são as três etapas fundamentais da **Mineração de Conhecimento** (Knowledge Mining) em sistemas de busca com IA (como o Azure AI Search). É o processo de transformar dados "bagunçados" em conhecimento útil.
 
-![Ciclo de Mineração de Conhecimento](./images/ingest.png)
+![Ciclo de Mineração de Conhecimento](./resources/ingest.png)
 
 ### 1. Ingerir (Ingest)
 
@@ -461,9 +464,347 @@ Essas são funcionalidades avançadas de processamento de linguagem natural que 
 
 ---
 
-## 📝 Próximos Passos
+---
 
-Este documento será atualizado com insights e resultados práticos obtidos durante os testes com Azure Speech Studio e Language Studio.
+## 🧪 Testes Práticos com Azure
+
+### Azure Speech Studio - Transcrição de Áudio com Ruído de Fundo
+
+#### Objetivo do Teste
+
+Testar a capacidade do Azure Speech Studio de transcrever corretamente um áudio do jogo **Madden NFL 20**, onde os comentaristas descrevem uma jogada em meio ao barulho intenso do estádio e da transmissão. O objetivo era verificar se a IA conseguiria distinguir a fala dos comentaristas mesmo com o ruído de fundo significativo.
+
+#### Resultados Obtidos
+
+A transcrição foi realizada com sucesso na maior parte do conteúdo, demonstrando a robustez do serviço. No entanto, foram identificados **2 erros específicos** que ilustram os desafios enfrentados pela IA em ambientes com ruído intenso.
+
+#### Análise dos Erros
+
+**Erro 1: "Pass the \*\*\*\*** and he. For the Seattle touchdown."\*\*
+
+```json
+{
+  "Id": "2de7bce3623542cd96bb7675bbb5c1d4",
+  "RecognitionStatus": "Success",
+  "DisplayText": "Pass the ****** and he.",
+  "NBest": [
+    {
+      "Confidence": 0.1630513,
+      "Lexical": "pass the tranny and he",
+      "MaskedITN": "pass the ****** and he",
+      "Display": "Pass the ****** and he."
+    },
+    {
+      "Confidence": 0.08408958,
+      "Lexical": "past the twenty and he",
+      "Display": "past the twenty and he"
+    }
+  ]
+}
+```
+
+Seguido por:
+
+```json
+{
+  "Id": "dd55320d4acf4bfc9d37ae03d1e427dd",
+  "RecognitionStatus": "Success",
+  "DisplayText": "For the Seattle touchdown.",
+  "NBest": [
+    {
+      "Confidence": 0.47404617,
+      "Lexical": "for the seattle touchdown",
+      "Display": "For the Seattle touchdown."
+    }
+  ]
+}
+```
+
+**Análise:** Este é o erro mais significativo. A confiança extremamente baixa (16.31%) na primeira frase indica que o modelo estava muito incerto. A segunda opção sugere "past the twenty and he", o que faz muito mais sentido no contexto de futebol americano, onde "twenty" se refere à linha de 20 jardas. O modelo provavelmente ouviu "twenty" mas interpretou como "tranny" devido ao ruído de fundo, e o sistema de filtro de conteúdo mascarou a palavra como `******`.
+
+A frase correta provavelmente era: **"Past the twenty and he is in for the Seattle touchdown."** O modelo separou incorretamente a frase em duas partes ("Pass the **\*\*** and he." e "For the Seattle touchdown.") e perdeu a conexão "is in", interpretando "past" como "pass" e "twenty" como uma palavra ofensiva que foi mascarada.
+
+**Erro 2: "a good" após "Week 1"**
+
+```json
+{
+  "Id": "a16bd39cec944c708a9f3db62b033448",
+  "RecognitionStatus": "Success",
+  "DisplayText": "DK Metcalf, 96 yards as his guys continue to pour it on. I think all teams probably like seeing that schedule for the first time, looking at Week 1, a good we're at home.",
+  "NBest": [
+    {
+      "Confidence": 0.83161277,
+      "Lexical": "DK metcalf ninety six yards as his guys continue to pour it on i think all teams probably like seeing that schedule for the first time looking at week one a good we're at home..."
+    }
+  ]
+}
+```
+
+**Análise:** O modelo transcreveu "a good" quando a frase correta provavelmente era **"oh good"**. Este é um erro comum em transcrições de fala, onde interjeições como "oh" podem ser confundidas com artigos como "a" devido à similaridade fonética, especialmente quando pronunciadas rapidamente ou em meio a ruído de fundo. A frase completa deveria ser: "looking at Week 1, oh good we're at home."
+
+#### Conclusões
+
+1. **Robustez em Ambientes Ruidosos:** O Speech Studio demonstrou capacidade de transcrever a maior parte do conteúdo mesmo com ruído significativo de estádio e transmissão.
+
+2. **Limitações Identificadas:**
+
+   - Palavras curtas ou truncadas pelo ruído podem ser mal interpretadas
+   - Termos técnicos específicos do contexto (como "twenty" referindo-se a jardas) podem ser confundidos com palavras similares foneticamente
+   - A confiança baixa (< 20%) é um bom indicador de que a transcrição pode estar incorreta
+
+3. **Recomendações:**
+   - Para melhorar a precisão, considerar pré-processamento de áudio para redução de ruído
+   - Utilizar modelos customizados treinados com vocabulário específico do domínio (futebol americano)
+   - Implementar validação pós-processamento para frases com baixa confiança
+
+#### Exemplo de Transcrição Bem-Sucedida
+
+```json
+{
+  "Id": "a16bd39cec944c708a9f3db62b033448",
+  "RecognitionStatus": "Success",
+  "DisplayText": "DK Metcalf, 96 yards as his guys continue to pour it on. I think all teams probably like seeing that schedule for the first time, looking at Week 1, a good we're at home. This is why you want to be home in Week 1. They're looking sharp.",
+  "NBest": [
+    {
+      "Confidence": 0.83161277,
+      "Lexical": "DK metcalf ninety six yards as his guys continue to pour it on..."
+    }
+  ]
+}
+```
+
+Esta transcrição teve alta confiança (83.16%) e capturou corretamente nomes próprios, números e contexto do jogo.
+
+![Exemplo Speech Studio](./resources/exemploEstudioDeFala.png)
+
+---
+
+### Azure Language Studio - Análise de Sentimento e Opinião
+
+#### Contexto do Teste
+
+Devido a limitações na criação de recursos personalizados no Language Studio (um bloqueio comum em contas de estudante/gratuitas quando a região está sobrecarregada ou possui limitações de capacidade), foi realizada a análise de uma avaliação de produto existente disponível na plataforma.
+
+**Nota:** Contas gratuitas ou de estudante do Azure frequentemente enfrentam restrições na criação de novos recursos, especialmente em regiões populares. Isso é uma limitação conhecida da plataforma e pode ser contornada tentando outras regiões ou aguardando disponibilidade de capacidade.
+
+#### Texto Analisado
+
+![Texto Pronto para Análise](./resources/ExemploLanguageStudio1.png)
+
+```
+I bought a size S and it fit perfectly. I found the zipper a little bit difficult to get up & down due to the side rushing. The color and material are beautiful in person. Amazingly comfortable!
+```
+
+#### Resultados da Análise
+
+**Sentimento Geral do Documento:**
+
+- **Sentimento:** Mixed (Misto)
+- **Confiança:** 74.00%
+- **Distribuição:**
+  - Positivo: 74.00%
+  - Neutro: 1.00%
+  - Negativo: 25.00%
+
+#### Análise Detalhada por Sentença
+
+**Sentença 1: "I bought a size S and it fit perfectly."**
+
+![Análise Sentença 1](./resources/ExemploLanguageStudio2.png)
+
+```json
+{
+  "sentiment": "positive",
+  "confidenceScores": {
+    "positive": 0.95,
+    "neutral": 0.04,
+    "negative": 0.01
+  },
+  "text": "I bought a size S and it fit perfectly. "
+}
+```
+
+- **Sentimento:** Positivo (95% de confiança)
+- **Análise:** Avaliação claramente positiva sobre o tamanho e o ajuste do produto.
+
+**Sentença 2: "I found the zipper a little bit difficult to get up & down due to the side rushing."**
+
+```json
+{
+  "sentiment": "negative",
+  "confidenceScores": {
+    "positive": 0,
+    "neutral": 0,
+    "negative": 0.99
+  },
+  "text": "I found the zipper a little bit difficult to get up & down due to the side rushing. ",
+  "targets": [
+    {
+      "sentiment": "negative",
+      "confidenceScores": {
+        "positive": 0,
+        "negative": 1
+      },
+      "text": "zipper",
+      "relations": [
+        {
+          "relationType": "assessment",
+          "ref": "#/documents/0/sentences/1/assessments/0"
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "sentiment": "negative",
+      "confidenceScores": {
+        "positive": 0,
+        "negative": 1
+      },
+      "text": "difficult",
+      "isNegated": false
+    }
+  ]
+}
+```
+
+- **Sentimento:** Negativo (99% de confiança)
+- **Opinião Extraída:**
+  - **Target (Aspecto):** "zipper"
+  - **Assessment (Avaliação):** "difficult" (negativo, 100%)
+- **Análise:** O modelo identificou corretamente que a reclamação é especificamente sobre o zíper, não sobre o produto em geral.
+
+**Sentença 3: "The color and material are beautiful in person."**
+
+![Análise Sentença 2 e 3](./resources/ExemploLanguageStudio3.png)
+
+```json
+{
+  "sentiment": "positive",
+  "confidenceScores": {
+    "positive": 0.99,
+    "neutral": 0,
+    "negative": 0
+  },
+  "text": "The color and material are beautiful in person. ",
+  "targets": [
+    {
+      "sentiment": "positive",
+      "text": "color",
+      "relations": [
+        {
+          "relationType": "assessment",
+          "ref": "#/documents/0/sentences/2/assessments/0"
+        }
+      ]
+    },
+    {
+      "sentiment": "positive",
+      "text": "material",
+      "relations": [
+        {
+          "relationType": "assessment",
+          "ref": "#/documents/0/sentences/2/assessments/0"
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "sentiment": "positive",
+      "confidenceScores": {
+        "positive": 1,
+        "negative": 0
+      },
+      "text": "beautiful",
+      "isNegated": false
+    }
+  ]
+}
+```
+
+- **Sentimento:** Positivo (99% de confiança)
+- **Opinião Extraída:**
+  - **Targets (Aspectos):** "color" e "material"
+  - **Assessment (Avaliação):** "beautiful" (positivo, 100%)
+- **Análise:** O modelo identificou que ambos os aspectos (cor e material) recebem a mesma avaliação positiva.
+
+**Sentença 4: "Amazingly comfortable!"**
+
+```json
+{
+  "sentiment": "positive",
+  "confidenceScores": {
+    "positive": 0.99,
+    "neutral": 0,
+    "negative": 0
+  },
+  "text": "Amazingly comfortable!"
+}
+```
+
+- **Sentimento:** Positivo (99% de confiança)
+- **Análise:** Avaliação extremamente positiva sobre o conforto do produto.
+
+![Análise Sentença 4 e Texto Original](./resources/ExemploLanguageStudio4.png)
+
+#### Insights Obtidos
+
+1. **Análise de Sentimento:** O Language Studio consegue identificar sentimentos diferentes em cada sentença, permitindo uma análise mais precisa do que uma avaliação geral.
+
+2. **Opinion Mining (Mineração de Opinião):** A funcionalidade de extração de opiniões identificou corretamente:
+
+   - Os aspectos específicos mencionados (zipper, color, material)
+   - As avaliações associadas a cada aspecto (difficult, beautiful)
+   - A relação entre aspectos e avaliações
+
+3. **Precisão Alta:** Todas as análises apresentaram confiança acima de 95%, demonstrando alta precisão do modelo.
+
+4. **Limitações Enfrentadas:** A impossibilidade de criar um recurso personalizado para testar com texto próprio é uma limitação real de contas gratuitas/estudante, mas os exemplos disponíveis permitiram uma compreensão completa das capacidades do serviço.
+
+5. **Teste Desejado (Não Realizado):** Um teste interessante que seria realizado se fosse possível criar um recurso personalizado, seria verificar a capacidade da IA de distinguir sentimentos em textos complexos e potencialmente confusos. A ideia seria criar um texto que misturasse opiniões positivas sobre outros produtos com opiniões negativas sobre o produto em questão, para testar se o modelo conseguiria identificar corretamente os diferentes aspectos e seus sentimentos associados, mesmo quando há informações conflitantes no mesmo texto. Este tipo de teste seria valioso para avaliar a robustez do sistema em cenários mais desafiadores do mundo real.
+
+#### Estrutura Completa do JSON de Resposta
+
+```json
+{
+  "documents": [
+    {
+      "id": "id__1497",
+      "sentiment": "mixed",
+      "confidenceScores": {
+        "positive": 0.74,
+        "neutral": 0.01,
+        "negative": 0.25
+      },
+      "sentences": [
+        {
+          "sentiment": "positive",
+          "confidenceScores": {
+            "positive": 0.95,
+            "neutral": 0.04,
+            "negative": 0.01
+          },
+          "text": "I bought a size S and it fit perfectly. "
+        }
+        // ... outras sentenças
+      ]
+    }
+  ],
+  "errors": []
+}
+```
+
+#### Conclusões
+
+O Azure Language Studio demonstrou excelente capacidade em:
+
+- Identificar sentimentos em nível de documento e sentença
+- Extrair opiniões específicas sobre aspectos do produto
+- Relacionar aspectos (targets) com suas avaliações (assessments)
+- Fornecer scores de confiança altos e precisos
+
+Apesar das limitações de conta gratuita/estudante, a análise dos exemplos disponíveis forneceu insights valiosos sobre as capacidades de análise de sentimento e mineração de opiniões da plataforma.
 
 ---
 
